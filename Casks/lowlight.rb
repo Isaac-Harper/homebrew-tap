@@ -1,6 +1,6 @@
 cask "lowlight" do
-  version "1.0.3"
-  sha256 "d0abd1f510e55bd3b02ed37941578c3351d50e5133475a239850e309ade39d75"
+  version "1.0.4"
+  sha256 "29856768f7b2ac497cfa8fb0a7d1c821d2a19075963947a077518002ce8d5623"
 
   url "https://github.com/Isaac-Harper/lowlight/releases/download/v#{version}/Lowlight-#{version}.zip"
   name "Lowlight"
